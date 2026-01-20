@@ -1,0 +1,38 @@
+[package]
+name = "studio-engine"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+# PDF Processing
+pdf = "0.9"
+lopdf = "0.34"
+
+# DOCX Processing
+docx-rs = "0.4"
+quick-xml = "0.37"
+
+# OCR
+image = "0.25"
+
+# LaTeX
+latex2mathml = "0.2"
+
+# FFI
+libc = "0.2"
+
+# Additional dependencies
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.0", features = ["v4"] }
